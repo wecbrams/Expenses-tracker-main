@@ -1,0 +1,44 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #252525;
+  font-family: "Baloo Tamma 2", sans-serif;
+}
+
+.navigation {
+  background: #222;
+  border-top: 2px solid #f2a900;
+  padding: 15px 40px;
+}
+
+.navigation a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.navigation a:hover {
+  color: #f2a900;
+}
+
+.main-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdwsPUsSssYIt0SxPpwnLYCfd2hZNabazAn-lqvYwIbg&s=10") center/cover fixed;
+  color: white;
+}
+
+.main-container h1 {
+  font-family: "Roboto Slab", serif;
+  color: #f2a900;
+  font-size: 3rem;
+}

@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Doctor's Appointment</title>
+</head>
+<body>
+
+  <h1>🏥 My Doctor's Appointment</h1>
+  <p>Fill in the form to book your appointment.</p>
+
+  <form>
+
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <label>Name:</label>
+      <input type="text" placeholder="Enter your name"><br><br>
+
+      <label>Patient ID:</label>
+      <input type="password"><br><br>
+
+      <label>Date of Birth:</label>
+      <input type="date">
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Your Visit</legend>
+
+      <label>Choose Doctor:</label>
+      <select>
+        <option>Dr. Ray</option>
+        <option>Dr. Lee</option>
+        <option>Dr. Sam</option>
+      </select>
+      <br><br>
+
+      <label>Reason for Visit:</label><br>
+      <input type="radio" name="reason"> Fever
+      <input type="radio" name="reason"> Cold
+      <input type="radio" name="reason"> Checkup
+      <input type="radio" name="reason"> Tooth Pain
+      <br><br>
+
+      <label>Notes:</label><br>
+      <textarea placeholder="Write your message"></textarea>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Preferred Visit Day</legend>
+
+      <input type="checkbox"> Monday
+      <input type="checkbox"> Wednesday
+      <input type="checkbox"> Friday
+    </fieldset>
+
+    <br>
+
+    <input type="submit" value="Book Appointment">
+
+  </form>
+
+</body>
+</html>
